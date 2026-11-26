@@ -48,4 +48,4 @@ Looking for an **LIA internship in Spring 2027**.
 
 ### 📫 Contact
 
-[Email] alvinlindberg@hotmail.se
+[Email] alvinlindberg@hotmail.se [LinkedIn] https://www.linkedin.com/in/alvinlindberg/
