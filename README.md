@@ -1,50 +1,51 @@
 # Alvin-Lindberg
-Hi, I'm Alvin 👋
+# Hi, I'm Alvin 👋
 
-.NET Developer Student based in Gothenburg, Sweden. Currently studying Software Development (.NET) and learning to build structured applications using C# and object-oriented programming.
+🎓 **.NET Developer Student** based in Gothenburg, Sweden.
 
-Looking to grow as a developer and secure an LIA placement in spring 2027.
+Currently studying Software Development (.NET), with a focus on C#, object-oriented programming and building applications.
 
-What I'm working on
+Looking for an **LIA internship in Spring 2027**.
 
-Solving LeetCode problems in C# to improve my problem-solving skills.
+---
 
-Building applications with C# and .NET.
+### 🚀 What I'm working on
 
-Learning backend development, databases and APIs.
+- Solving LeetCode problems using C#.
+- Building applications with C# and .NET.
+- Learning backend development, SQL and REST APIs.
+- Improving my problem-solving skills through practical projects.
 
-Working on collaborative projects using Git and GitHub.
+### 💻 Projects
 
-Projects
+| Project | Description |
+|:---|:---|
+| [LeetCode Solutions](https://github.com/AlvinLindberg/leetcode-solutions)| Algorithm and problem-solving practice in C#.
 
-Project
+### 🛠️ Tech & Skills
 
-What it shows
+**Languages**
 
-LeetCode Solutions
+`C#` `SQL` `JavaScript` `HTML` `CSS`
 
-Algorithmic problem-solving in C#
+**Technologies & Tools**
 
-RestaurangSystem
+`.NET` `Git` `GitHub` `JSON` `REST APIs`
 
-OOP, JSON data storage, classes and collaborative development
+**Concepts**
 
-Tech & Skills
+`OOP` `Algorithms` `Data Structures` `Backend Development`
 
-Languages: C#, SQL, JavaScript, HTML, CSS
+### 📚 Currently learning
 
-Technologies: .NET, Git, GitHub, JSON, REST APIs
+- Advanced C# and OOP
+- Data Structures & Algorithms
+- SQL and database management
+- API development
+- Clean and maintainable code
 
-Concepts: OOP, Algorithms, Data Structures, Backend & Frontend Development
+---
 
-Currently Learning
+### 📫 Contact
 
-C# and advanced OOP
-
-Data Structures & Algorithms
-
-SQL and database management
-
-API development
-
-Clean and maintainable code
+[Email] alvinlindberg@hotmail.se
